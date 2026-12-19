@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://nodelink.js.org">Documentation</a> ·
-  <a href="https://nodelink.js.org/docs/api/rest">API Reference</a> ·
-  <a href="https://nodelink.js.org/docs/config">Configuration</a> ·
-  <a href="https://nodelink.js.org/docs/differences">NodeLink vs Lavalink</a> ·
-  <a href="https://nodelink.js.org/docs/troubleshooting">Troubleshooting</a>
+  <a href="https://nodelink.1lucas1apk.com.br">Documentation</a> ·
+  <a href="https://nodelink.1lucas1apk.com.br/docs/api/rest">API Reference</a> ·
+  <a href="https://nodelink.1lucas1apk.com.br/docs/config">Configuration</a> ·
+  <a href="https://nodelink.1lucas1apk.com.br/docs/differences">NodeLink vs Lavalink</a> ·
+  <a href="https://nodelink.1lucas1apk.com.br/docs/troubleshooting">Troubleshooting</a>
 </p>
 
 ---
@@ -93,7 +93,7 @@ The matrix below keeps the structure and notes from the previous README. Its `v3
 | [nyxx_lavalink](https://github.com/nyxx-discord/nyxx_lavalink) | Dart | unknown | No | v1 | |
 | [Lavalink.lua](https://github.com/filispeen/lavalink.lua) | Lua | Yes | Yes | v1, v2, v3 | Mambo |
 
-> The legacy columns above have not been revalidated against the current NodeLink build. For the requirements a client must implement to use NodeLink-specific capabilities, see [Minimum Client Requirements](https://nodelink.js.org/docs/minimum-client-requirements).
+> The legacy columns above have not been revalidated against the current NodeLink build. For the requirements a client must implement to use NodeLink-specific capabilities, see [Minimum Client Requirements](https://nodelink.1lucas1apk.com.br/docs/minimum-client-requirements).
 
 ## What can it do?
 
@@ -106,7 +106,7 @@ Quite a bit happens between asking for a track and hearing it in a voice channel
 - **Extra capabilities:** lyrics, chapters, music meaning, SponsorBlock, incoming voice frames, YouTube live chat and stream access endpoints.
 - **Monitoring:** Prometheus metrics and a built-in profiler interface for inspecting the running server.
 
-The sections below show how these parts fit together. For the full set of options and feature-specific instructions, head to the [documentation](https://nodelink.js.org).
+The sections below show how these parts fit together. For the full set of options and feature-specific instructions, head to the [documentation](https://nodelink.1lucas1apk.com.br).
 
 ---
 
@@ -172,7 +172,7 @@ Copy-Item config.default.ts config.ts
 npm run start
 ```
 
-That's it. NodeLink will start using the settings in `config.ts`. To adjust sources, filters, workers, authentication or the listening address, take a look at the [Configuration Guide](https://nodelink.js.org/docs/config).
+That's it. NodeLink will start using the settings in `config.ts`. To adjust sources, filters, workers, authentication or the listening address, take a look at the [Configuration Guide](https://nodelink.1lucas1apk.com.br/docs/config).
 
 ### Docker
 
@@ -237,7 +237,7 @@ docker build \
 docker run -d --name nodelink -p 3000:3000 nodelink:local
 ```
 
-For additional deployment details, use the [Configuration Guide](https://nodelink.js.org/docs/config).
+For additional deployment details, use the [Configuration Guide](https://nodelink.1lucas1apk.com.br/docs/config).
 
 ### Prefer Bun?
 
@@ -376,7 +376,7 @@ The source modules cover music services, video platforms, live streams, local fi
 
 Some sources provide a playable stream directly. Others resolve a track's metadata and delegate audio retrieval to another source. Finding a track in a provider's catalog does not necessarily mean that provider is delivering the audio bytes.
 
-The default configuration enables 49 of the 52 source modules in the repository. Providers may still require credentials, cookies, tokens, external services or extra configuration. Third-party changes can also affect availability. The [Configuration Guide](https://nodelink.js.org/docs/config) lists the provider-specific options.
+The default configuration enables 49 of the 52 source modules in the repository. Providers may still require credentials, cookies, tokens, external services or extra configuration. Third-party changes can also affect availability. The [Configuration Guide](https://nodelink.1lucas1apk.com.br/docs/config) lists the provider-specific options.
 
 ---
 
@@ -408,7 +408,7 @@ NodeLink exposes Prometheus metrics at `GET /v4/metrics`. The `prom-client` pack
 
 Metrics availability is controlled by configuration, and the endpoint uses the configured authorization. The registry includes metrics related to API requests, sources, players, workers, memory, CPU and audio-frame counters.
 
-The [Troubleshooting guide](https://nodelink.js.org/docs/troubleshooting) is a good place to start when something doesn't behave as expected.
+The [Troubleshooting guide](https://nodelink.1lucas1apk.com.br/docs/troubleshooting) is a good place to start when something doesn't behave as expected.
 
 ---
 
@@ -436,12 +436,12 @@ All packages above are regular runtime dependencies in `package.json`; `prom-cli
 
 The README is the starting point. The documentation goes deeper when you need the full list of options or request details.
 
-- [Configuration](https://nodelink.js.org/docs/config) — server settings, sources, filters, workers, security and metrics.
-- [API Reference](https://nodelink.js.org/docs/api/rest) — REST endpoints and request details.
-- [Community Plugins](https://nodelink.js.org/docs/plugins) — extend NodeLink with community-maintained plugins.
-- [NodeLink vs Lavalink](https://nodelink.js.org/docs/differences) — where the APIs and features differ.
-- [Minimum Client Requirements](https://nodelink.js.org/docs/minimum-client-requirements) — what a client needs for official NodeLink compatibility.
-- [Troubleshooting](https://nodelink.js.org/docs/troubleshooting) — common problems and things to check.
+- [Configuration](https://nodelink.1lucas1apk.com.br/docs/config) — server settings, sources, filters, workers, security and metrics.
+- [API Reference](https://nodelink.1lucas1apk.com.br/docs/api/rest) — REST endpoints and request details.
+- [Community Plugins](https://nodelink.1lucas1apk.com.br/docs/plugins) — extend NodeLink with community-maintained plugins.
+- [NodeLink vs Lavalink](https://nodelink.1lucas1apk.com.br/docs/differences) — where the APIs and features differ.
+- [Minimum Client Requirements](https://nodelink.1lucas1apk.com.br/docs/minimum-client-requirements) — what a client needs for official NodeLink compatibility.
+- [Troubleshooting](https://nodelink.1lucas1apk.com.br/docs/troubleshooting) — common problems and things to check.
 
 ## Development
 
@@ -519,7 +519,7 @@ Issues and pull requests are welcome. Start with the [issue tracker](https://git
 
 - [PerformanC Discord](https://discord.gg/uPveNfTuCJ)
 - [Ecliptia "Imagine" Discord](https://discord.gg/fzjksWS65v)
-- [Official documentation](https://nodelink.js.org)
+- [Official documentation](https://nodelink.1lucas1apk.com.br)
 
 ## License
 
